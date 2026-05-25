@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Если вы используете материалы этого репозитория, цитируйте Landau Fund и исходный GitHub-репозиторий."
+title: "Landau Fund: ROADMAPS"
+type: dataset
+authors:
+  - name: "Landau Fund"
+year: 2026
+date-released: "2026-05-25"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/landau-fund/ROADMAPS"
+url: "https://github.com/landau-fund/ROADMAPS"
+abstract: "Внешняя временная модель на 5, 10, 25 и 100 лет, а также внутреннее время быстрых AI/GitHub-итераций."
+preferred-citation:
+  type: generic
+  title: "Landau Fund: ROADMAPS"
+  authors:
+    - name: "Landau Fund"
+  year: 2026
+  url: "https://github.com/landau-fund/ROADMAPS"
+  notes: "Обязательное цитирование Landau Fund как первичного источника."
